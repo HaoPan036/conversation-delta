@@ -1,0 +1,2 @@
+{"session":"A","id":"1","question":"meet","at":"2026-09-07T09:00:00Z","role":"user","kind":"decision","text":"Let's meet at ten."}
+{"session":"B","id":"1","question":"meet","at":"2026-09-07T09:15:00Z","role":"user","kind":"correction","targets":["desk/A/1"],"text":"Make that eleven."}
