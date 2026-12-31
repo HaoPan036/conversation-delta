@@ -1,6 +1,6 @@
 # conversation-delta
 
-[中文快速上手](README.zh-CN.md) · [File format and recovery](docs/format.md) · [Related tools](docs/related.md)
+[简体中文](README.zh-CN.md)
 
 **“When did I agree to go sketching every week?”**
 
@@ -9,6 +9,8 @@ It takes two chats to piece it together. Going every week was the assistant’s 
 With conversation-delta, you can record a decision and add a correction or withdrawal when you change your mind. Look it up later and the latest decision comes first. The timeline underneath shows who said what and exactly which statement changed.
 
 Type an entry at the command line or import conversations you’ve labeled. The tool works offline and never scans your chats.
+
+[File format and recovery](docs/format.md) · [Related tools](docs/related.md)
 
 ## Try it without keeping any data
 

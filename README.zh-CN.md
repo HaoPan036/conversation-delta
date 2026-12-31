@@ -1,6 +1,6 @@
 # conversation-delta
 
-[English](README.md) · [字段说明与故障恢复](docs/format.md) · [同类工具对照](docs/related.md)
+[English](README.md)
 
 **“我什么时候答应每周都去写生了？”**
 
@@ -9,6 +9,8 @@
 用 conversation-delta 记下自己的决定，改主意时再补一句。下次查这件事，第一行就能看到最后怎么定的。再往下看，谁提的建议，你答应了什么，后来又改了哪一句，都有原话可查。
 
 你可以在命令行里直接记，也可以导入自己标注过的对话。工具在本机离线运行，不会自行读取聊天记录。
+
+[字段说明与故障恢复](docs/format.md) · [同类工具对照](docs/related.md)
 
 ## 一条命令试用
 
