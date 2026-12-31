@@ -2,19 +2,31 @@
 
 [中文快速上手](README.zh-CN.md) · [File format and recovery](docs/format.md) · [Related tools](docs/related.md)
 
-**What changed about this question since I last checked?** See the current answer, the original words and exactly which statement a user corrected or withdrew across sessions.
+**“When did I agree to go sketching every week?”**
 
-Runs offline with Python 3.9+ and its standard `sqlite3` module. No install required. Type your own words at a prompt or import annotated JSONL. The CLI never scans chats, calls a model or guesses which statements belong together.
+It takes two chats to piece it together. Going every week was the assistant’s suggestion. You said, “I’ll go just this Saturday.” On Thursday, back in the other chat, you wrote, “I won’t go this Saturday either.”
+
+With conversation-delta, you can record a decision and add a correction or withdrawal when you change your mind. Look it up later and the latest decision comes first. The timeline underneath shows who said what and exactly which statement changed.
+
+Type an entry at the command line or import conversations you’ve labeled. The tool works offline and never scans your chats.
 
 ## Try it without keeping any data
 
-From the extracted directory, run this [fictional walkthrough](examples/record.py). It uses a temporary database and shows the commands, the change from ten to eleven and the eventual cancellation.
+You’ll need Python 3.9+ with the standard `sqlite3` module. Run the [fictional sketch walk example](examples/replay.py) from the project directory.
+
+```sh
+python3 examples/replay.py
+```
+
+Look for `attend` near the end of the output. Monday’s proposal came from the assistant. Tuesday’s one-time commitment came from you. Thursday’s withdrawal links back to Tuesday’s exact words. The current status is `withdrawn`.
+
+## Record a decision across sessions
+
+To see how to enter your own decisions, try the [meeting example](examples/record.py). The meeting moves from ten to eleven, then gets canceled. Both demos use temporary databases and clean up when they exit.
 
 ```sh
 python3 examples/record.py
 ```
-
-## Record a decision across sessions
 
 Run each command separately. **Wait for `Enter one line >`**, type one line and press Enter. Keep private words out of shell history by leaving them out of commands, including `echo` pipelines. Use neutral labels. Terminal scrollback and the database can contain plaintext.
 
@@ -53,11 +65,7 @@ python3 conversation_delta.py --db my-notes/meet.db show meet --format text
 
 ## Try an annotated feed
 
-```sh
-python3 examples/replay.py
-```
-
-The demo uses fictional records in a temporary directory and cleans up on exit. An assistant suggests a weekly sketch walk. The user agrees to **this Saturday only** in another session, then withdraws that agreement back in the first window. The timeline shows `ash/A/3` citing `birch/B/1`. The poster question stays open. Replaying the same files adds zero events.
+The sketch walk example uses two JSONL files with explicit labels and references. In the timeline, `ash/A/3` cites `birch/B/1`. The question about the poster typeface stays open. Replaying the same files adds zero events.
 
 ## Start with two lines of your own
 
